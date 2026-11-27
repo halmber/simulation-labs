@@ -1,0 +1,5 @@
+NetLogo-*/
+CoppeliaSim_*/
+results/
+__pycache__/
+*.log
